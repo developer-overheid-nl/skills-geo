@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.4.8](https://github.com/developer-overheid-nl/skills-geo/compare/v0.4.7...v0.4.8) (2026-12-11)
+
+
+### Opgelost
+
+* ogc-checker versie bijgewerkt naar v1.4.2 in geo-api ([#393](https://github.com/developer-overheid-nl/skills-geo/issues/393)) ([34446a1](https://github.com/developer-overheid-nl/skills-geo/commit/34446a11ce03411c806712c272e6c5618c6035e7))
+
+## [0.4.7](https://github.com/developer-overheid-nl/skills-geo/compare/v0.4.6...v0.4.7) (2026-11-19)
+
+
+### Opgelost
+
+* werk ogc-checker versie-pin bij naar v1.4.1 in geo-api ([#385](https://github.com/developer-overheid-nl/skills-geo/issues/385)) ([a80b133](https://github.com/developer-overheid-nl/skills-geo/commit/a80b1330653a14d8a634d1bed8747185100bee02))
+
 ## [0.4.6](https://github.com/developer-overheid-nl/skills-geo/compare/v0.4.5...v0.4.6) (2026-10-31)
 
 
